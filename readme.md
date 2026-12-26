@@ -1,4 +1,4 @@
-# 🔗 url-go — A Full-Stack URL Shortener
+# 🔗 LinkScale — A Full-Stack URL Shortener
 
 A production-style **URL shortener** with click analytics, geo-tracking, custom short codes, and link expiry. Built as a monorepo with a **React** frontend, an **Express + MongoDB** backend, and a shared **logging middleware**.
 
